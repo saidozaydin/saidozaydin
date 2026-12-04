@@ -1,17 +1,1 @@
-<div align="center">
-Merhaba, ben Said 👋
-
-Türkiye'den bir yazılım geliştirici — mobil, backend ve oyun geliştirme üzerine çalışıyorum.
-
-<a href="https://www.linkedin.com/in/muhammed-said-%C3%B6zayd%C4%B1n"> <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /> </a>
-
-<br/><br/>
-
-Diller
-<img src="https://skillicons.dev/icons?i=c,cpp,cs,java,kotlin,py&perline=6" alt="Diller" />
-Teknolojiler ve Araçlar
-<img src="https://skillicons.dev/icons?i=androidstudio,dotnet,django,unity,unreal,arduino,postgres,mongodb,docker,git,linux,postman&perline=6" alt="Araçlar" />
-
-<br/><br/>
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=saidozaydin&show_icons=true&hide_border=true&bg_color=00000000&title_color=58a6ff&icon_color=58a6ff&text_color=8b949e" alt="GitHub istatistikleri" /> <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs?username=saidozaydin&layout=compact&hide_border=true&bg_color=00000000&title_color=58a6ff&text_color=8b949e" alt="En çok kullanılan diller" /> </div>
+<h1 align="center">Merhaba, ben Said 👋</h1> <p align="center"> Türkiye'den bir yazılım geliştirici — mobil, backend ve oyun geliştirme üzerine çalışıyorum. </p> <p align="center"> <a href="https://www.linkedin.com/in/muhammed-said-özaydın" target="_blank"> <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /> </a> </p> <br/> <h3 align="center">Diller</h3> <p align="center"> <img src="https://skillicons.dev/icons?i=c,cpp,cs,java,kotlin,py" alt="Diller" /> </p> <h3 align="center">Teknolojiler ve Araçlar</h3> <p align="center"> <img src="https://skillicons.dev/icons?i=androidstudio,dotnet,django,unity,unreal,arduino&perline=6" alt="Teknolojiler" /> <br/> <img src="https://skillicons.dev/icons?i=postgres,mongodb,docker,git,linux,postman&perline=6" alt="Araçlar" /> </p>
